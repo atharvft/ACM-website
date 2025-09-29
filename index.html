@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBIT Tech Ecosystem Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="logo">
+                    <h1>Don Bosco Institute of Technology Tech Hub</h1>
+                    <span class="logo__subtitle">ACM • Teknack • Innovation</span>
+                </div>
+                <nav class="nav">
+                    <button class="nav__item active" data-tab="overview">Overview</button>
+                    <button class="nav__item" data-tab="matchmaking">Matchmaking</button>
+                    <button class="nav__item" data-tab="events">Events</button>
+                    <button class="nav__item" data-tab="mentorship">Mentorship</button>
+                    <button class="nav__item" data-tab="achievements">Achievements</button>
+                    <button class="nav__item" data-tab="incubator">Idea Incubator</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Overview Section -->
+            <section id="overview" class="section active">
+                <div class="hero">
+                    <h2>Welcome to the Student Tech Ecosystem Hub</h2>
+                    <p>Connect, collaborate, and innovate with the DBIT technical community</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card__number" id="total-members">450</div>
+                        <div class="stat-card__label">Active Members</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__number" id="active-projects">23</div>
+                        <div class="stat-card__label">Active Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__number" id="total-events">156</div>
+                        <div class="stat-card__label">Events Hosted</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__number" id="hackathon-wins">12</div>
+                        <div class="stat-card__label">Hackathon Wins</div>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card" data-target="matchmaking">
+                        <h3>Project Matchmaking</h3>
+                        <p>Find teammates with complementary skills and shared interests</p>
+                        <div class="feature-card__cta">Explore →</div>
+                    </div>
+                    <div class="feature-card" data-target="events">
+                        <h3>Live Events</h3>
+                        <p>Stay updated on hackathons, workshops, and tech talks</p>
+                        <div class="feature-card__cta">Browse →</div>
+                    </div>
+                    <div class="feature-card" data-target="mentorship">
+                        <h3>Mentorship</h3>
+                        <p>Connect with experienced mentors and guide junior members</p>
+                        <div class="feature-card__cta">Connect →</div>
+                    </div>
+                    <div class="feature-card" data-target="incubator">
+                        <h3>Idea Incubator</h3>
+                        <p>Turn raw ideas into reality with community support</p>
+                        <div class="feature-card__cta">Innovate →</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project Matchmaking Section -->
+            <section id="matchmaking" class="section">
+                <div class="section-header">
+                    <h2>Project Matchmaking</h2>
+                    <button class="btn btn--primary" id="create-profile-btn">Create Profile</button>
+                </div>
+
+                <div class="filters">
+                    <input type="text" class="form-control" id="skill-search" placeholder="Search by skills...">
+                    <select class="form-control" id="availability-filter">
+                        <option value="">All Availability</option>
+                        <option value="available">Available</option>
+                        <option value="busy">Busy</option>
+                    </select>
+                    <select class="form-control" id="year-filter">
+                        <option value="">All Years</option>
+                        <option value="2nd">2nd Year</option>
+                        <option value="3rd">3rd Year</option>
+                        <option value="4th">4th Year</option>
+                    </select>
+                </div>
+
+                <div class="members-grid" id="members-grid">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </section>
+
+            <!-- Live Events Section -->
+            <section id="events" class="section">
+                <div class="section-header">
+                    <h2>Live Events Timeline</h2>
+                    <button class="btn btn--primary" id="add-event-btn">Add Event</button>
+                </div>
+
+                <div class="events-timeline" id="events-timeline">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </section>
+
+            <!-- Mentorship Section -->
+            <section id="mentorship" class="section">
+                <div class="section-header">
+                    <h2>Mentorship Marketplace</h2>
+                    <div class="mentor-toggle">
+                        <button class="btn btn--outline" id="find-mentor-btn">Find Mentor</button>
+                        <button class="btn btn--outline" id="become-mentor-btn">Become Mentor</button>
+                    </div>
+                </div>
+
+                <div class="mentors-grid" id="mentors-grid">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </section>
+
+            <!-- Achievements Section -->
+            <section id="achievements" class="section">
+                <div class="section-header">
+                    <h2>Community Achievements</h2>
+                </div>
+
+                <div class="achievements-content">
+                    <div class="achievement-stats">
+                        <div class="progress-item">
+                            <div class="progress-item__header">
+                                <span>Hackathon Participation</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-item__header">
+                                <span>Research Publications</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-item__header">
+                                <span>Open Source Contributions</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="achievements-list" id="achievements-list">
+                        <!-- Dynamic content will be inserted here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Idea Incubator Section -->
+            <section id="incubator" class="section">
+                <div class="section-header">
+                    <h2>Idea Incubator</h2>
+                    <button class="btn btn--primary" id="submit-idea-btn">Submit Idea</button>
+                </div>
+
+                <div class="incubator-filters">
+                    <select class="form-control" id="idea-status-filter">
+                        <option value="">All Status</option>
+                        <option value="idea">Ideas</option>
+                        <option value="development">In Development</option>
+                        <option value="prototype">Prototype</option>
+                    </select>
+                    <select class="form-control" id="idea-sort">
+                        <option value="votes">Sort by Votes</option>
+                        <option value="date">Sort by Date</option>
+                    </select>
+                </div>
+
+                <div class="ideas-grid" id="ideas-grid">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modals -->
+    <div id="profile-modal" class="modal hidden">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Create Your Profile</h3>
+                <button class="modal__close">&times;</button>
+            </div>
+            <div class="modal__body">
+                <form id="profile-form">
+                    <div class="form-group">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" id="profile-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Skills (comma separated)</label>
+                        <input type="text" class="form-control" id="profile-skills" placeholder="JavaScript, React, Python">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Interests (comma separated)</label>
+                        <input type="text" class="form-control" id="profile-interests" placeholder="Web Development, AI, IoT">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Year</label>
+                        <select class="form-control" id="profile-year">
+                            <option value="2nd">2nd Year</option>
+                            <option value="3rd">3rd Year</option>
+                            <option value="4th">4th Year</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Branch</label>
+                        <select class="form-control" id="profile-branch">
+                            <option value="CSE">Computer Science</option>
+                            <option value="IT">Information Technology</option>
+                            <option value="ECE">Electronics & Communication</option>
+                            <option value="EE">Electrical Engineering</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Save Profile</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="event-modal" class="modal hidden">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 id="event-modal-title">Event Details</h3>
+                <button class="modal__close">&times;</button>
+            </div>
+            <div class="modal__body" id="event-modal-body">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <div id="idea-modal" class="modal hidden">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Submit New Idea</h3>
+                <button class="modal__close">&times;</button>
+            </div>
+            <div class="modal__body">
+                <form id="idea-form">
+                    <div class="form-group">
+                        <label class="form-label">Idea Title</label>
+                        <input type="text" class="form-control" id="idea-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-control" id="idea-description" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Tags (comma separated)</label>
+                        <input type="text" class="form-control" id="idea-tags" placeholder="AI, Mobile, IoT">
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Submit Idea</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="notification" class="notification hidden">
+        <div class="notification__content">
+            <span class="notification__message"></span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
